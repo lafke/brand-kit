@@ -94,6 +94,19 @@ for dark backgrounds, so they are hard to see on a white page.
 [![Powered by Lafke](https://raw.githubusercontent.com/lafke/brand-kit/main/badges/powered-by.svg)](https://lafke.dev)
 ```
 
+### Hosted files
+
+The badges and logos are also served from `https://lafkeassets.com`, with the same file names.
+Use this host on a website, where it is cached for a day and delivered by a CDN. Use
+`raw.githubusercontent.com` for READMEs on GitHub.
+
+```md
+[![Powered by Lafke](https://lafkeassets.com/badges/powered-by.svg)](https://lafke.dev)
+```
+
+For example, `https://lafkeassets.com/badges/scanned-by-outline.svg` or
+`https://lafkeassets.com/logos/wordmark-blue.svg`.
+
 ### Light and dark themes
 
 To switch between a light and a dark style with the reader's theme, use `<picture>`:
